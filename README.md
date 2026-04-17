@@ -1,6 +1,7 @@
 # Project: えーじぇんてぃっくわーくふろーさーちえんじん（笑） / Agentic Workflow Search Engine lol
 
 > Status: Concept / architecture draft. Not implemented yet.  
+
 日本語
 > 現在は構想・設計段階であり、実装は未着手です。
 > 本リポジトリは、「意味ドリフト」をプロンプト調整ではなく構造設計の問題として扱い、その抑制を目指すアーキテクチャ案です。
