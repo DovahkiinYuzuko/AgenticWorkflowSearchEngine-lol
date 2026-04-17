@@ -2,6 +2,11 @@
 
 > Status: Concept / architecture draft. Not implemented yet.  
 > 現在は構想・設計段階であり、実装は未着手です。
+> 本リポジトリは、「意味ドリフト」をプロンプト調整ではなく構造設計の問題として扱い、その抑制を目指すアーキテクチャ案です。
+この発想に興味を持ち、実装・検証・改善に挑戦してくださるコントリビューターを歓迎します。
+> I've done the thinking part. Now I'm looking for a slightly unhinged implementer who wants to turn this drift-killer into something real.
+If the idea clicks with you, feel free to build on it, challenge it, fork it, or make it actually work.
+
 
 ## 目次/INDEX
 
